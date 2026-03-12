@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 8118c1de8e109bd419c613ff4603c63a
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 259936
+  packageName: Simple Sign-In with Facebook
+  packageVersion: 2.7
+  assetPath: Assets/SimpleSignIn/Facebook/Scripts/SavedAuth.cs
+  uploadId: 726725

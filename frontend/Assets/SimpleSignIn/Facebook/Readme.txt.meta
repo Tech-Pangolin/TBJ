@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 3ba65b246b1b3d042afb000daf378a11
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 259936
+  packageName: Simple Sign-In with Facebook
+  packageVersion: 2.7
+  assetPath: Assets/SimpleSignIn/Facebook/Readme.txt
+  uploadId: 726725

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: c012001bc7628eb44afc4693020b5132
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 259936
+  packageName: Simple Sign-In with Facebook
+  packageVersion: 2.7
+  assetPath: Assets/SimpleSignIn/Facebook/Example.unity
+  uploadId: 726725

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "29528614554",
+    "project_id": "thebigjoker-978c2",
+    "storage_bucket": "thebigjoker-978c2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:29528614554:android:39cd7c416f618de0902123",
+        "android_client_info": {
+          "package_name": "com.cla.thebigjokerapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDh9-op4VauxxBeCCUmaFJMZxxrG-n2Qc0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

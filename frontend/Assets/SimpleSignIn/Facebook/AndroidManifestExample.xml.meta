@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 18e4f5a88859d0f4fbaa401fe43ba418
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 259936
+  packageName: Simple Sign-In with Facebook
+  packageVersion: 2.7
+  assetPath: Assets/SimpleSignIn/Facebook/AndroidManifestExample.xml
+  uploadId: 726725

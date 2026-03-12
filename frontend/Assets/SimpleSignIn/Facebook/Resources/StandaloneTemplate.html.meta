@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 6bcba7372a7ea6e419037b3d9a64aa99
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 259936
+  packageName: Simple Sign-In with Facebook
+  packageVersion: 2.7
+  assetPath: Assets/SimpleSignIn/Facebook/Resources/StandaloneTemplate.html
+  uploadId: 726725
